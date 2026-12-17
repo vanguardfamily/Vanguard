@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Установка / обновление WhatsApp-бота Vanguard на сервере (Ubuntu).
-# Запуск:  curl -fsSL https://raw.githubusercontent.com/Yelzhas2003/vanguard/main/bot/install.sh | bash
+# Запуск:  curl -fsSL https://raw.githubusercontent.com/vanguardfamily/Vanguard/main/bot/install.sh | bash
 set -e
 echo "== Vanguard-бот: установка =="
 sudo apt-get update -y >/dev/null
@@ -16,7 +16,7 @@ if ! command -v node >/dev/null || [ "$(node -v | cut -d. -f1 | tr -d v)" -lt 22
   sudo apt-get install -y nodejs >/dev/null
 fi
 DIR="$HOME/vanguard"
-if [ -d "$DIR/.git" ]; then git -C "$DIR" pull --ff-only; else git clone https://github.com/Yelzhas2003/Vanguard.git "$DIR"; fi
+if [ -d "$DIR/.git" ]; then git -C "$DIR" pull --ff-only; else git clone https://github.com/vanguardfamily/Vanguard.git "$DIR"; fi
 cd "$DIR/bot"
 npm install --omit=dev --no-audit --no-fund
 if [ ! -f .env ]; then

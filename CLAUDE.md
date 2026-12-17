@@ -8,7 +8,7 @@ CRM команды Vanguard: подготовка клиентов к экзам
 Города: Астана, Алматы, Шымкент, Бишкек, «Остальные регионы».
 Пользователи — тренер (владелец), капитан и игроки: учителя, тех специалисты, продажники.
 
-- Сайт: https://yelzhas2003.github.io/Vanguard/ (GitHub Pages, ветка `main`; изменения появляются через 1–2 минуты после push).
+- Сайт: https://vanguardfamily.github.io/Vanguard/ (GitHub Pages, ветка `main`; изменения появляются через 1–2 минуты после push).
 - Весь сайт — один файл `index.html` (vanilla JS, без сборки и фреймворков). Chart.js подгружается с CDN.
 - База — Supabase: одна таблица `public.docs` (см. `supabase-setup.sql`), поверх неё в коде сделан слой в стиле Firestore: `makeStore`, `doc`, `collection`, `onSnapshot`, `setDoc`, `updDoc`. Путь всех данных — `BASE = 'vg/main/'`.
 - Коллекции: `clients`, `employees`, `payments` (документ на период: `payments/{periodKey}.byEmp[empId] = [{amount, date, at, by, cid?, mig?, rest?}]`), `periods`, `bonuses`, `tasks`, `leads`, `schedule`, `expenses`, `viewers`, `log`.

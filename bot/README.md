@@ -45,7 +45,7 @@
 1. На странице сервера нажмите **Console connection** → **Launch Cloud Shell connection** (или подключитесь по SSH).
 2. Вставьте одну команду и нажмите Enter:
    ```
-   curl -fsSL https://raw.githubusercontent.com/Yelzhas2003/vanguard/main/bot/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/vanguardfamily/Vanguard/main/bot/install.sh | bash
    ```
 3. Когда спросит — введите логин `bot` и пароль из шага 1, затем ключ ИИ (Anthropic). Ключ хранится только на сервере в файле `.env`.
 

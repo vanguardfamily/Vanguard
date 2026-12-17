@@ -14,7 +14,7 @@ const { load } = require('./sitelogic');
 
 const ROOT = process.env.SITE_ROOT || path.join(__dirname, '..');
 const AUTH_DIR = path.join(__dirname, 'auth');
-const SITE = process.env.SITE_URL || 'https://yelzhas2003.github.io/Vanguard/';
+const SITE = process.env.SITE_URL || 'https://vanguardfamily.github.io/Vanguard/';
 const LOGIN = process.env.BOT_LOGIN || '';
 const PASS = process.env.BOT_PASSWORD || '';
 const log = pino({ level: process.env.LOG_LEVEL || 'info' });
